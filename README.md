@@ -1,5 +1,7 @@
 # chessprac
 
+**Live app: <https://hyprcs.github.io/chessprac/>**
+
 Pulls your chess.com and Lichess games into one profile, finds the positions in the first 20 moves where you keep going wrong, and drills them until the right move is automatic.
 
 A static site (Vite + TypeScript + Preact). Everything runs in your browser: games, analysis and review schedule live in IndexedDB, and Stockfish runs in Web Workers.
